@@ -65,6 +65,11 @@ Hyprland catches the keys: Super+Tab sends a global shortcut to the Quickshell o
 handler activates the selected window when Super is released. The overlay itself is a Quickshell
 layer surface per monitor with `ScreencopyView` previews.
 
+## Extras
+
+[`fish/`](fish/) has a fish terminal setup that goes with it: roasts for mistyped commands, a greeting,
+and a project picker that opens Claude Code / VS Code. See [fish/README.md](fish/README.md).
+
 ## License
 
 GPL-3.0, like Caelestia.
