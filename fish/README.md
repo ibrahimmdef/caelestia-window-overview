@@ -14,7 +14,7 @@ A rude but useful fish setup that goes with the Caelestia desktop.
   5. and up: threatens to shut the system down (it only threatens)
 
   The streak resets after any command that works. It only runs in a terminal you type in, so scripts and `fish -c` are not affected.
-- **Greeting.** A typed-out greeting with an `undefined` logo, a few lightly sarcastic lines, and an "are you drunk?" check after 8 PM.
+- **Greeting.** A JARVIS-style greeting with an `undefined` logo. It roasts you by time of day and brings up things it knows about you: yesterday's typo count, how often you open terminals, your last commit, how long a project has been going. After 8 PM it always asks if you're drunk. It types at reading speed; press any key to skip straight to the prompt (the key is kept).
 - **Recent projects.** The greeting lists the projects you touched in the last 7 days. Type `p1` / `p2` to open one.
 - **`p`**: lists every project in `~/projects` and `~/Projects`, newest first. Projects with uncommitted or unpushed work get a red note with the changed files.
 - **Project menu** (from `p`, `p1`, `p2`): shows branch / uncommitted / last commit, then:

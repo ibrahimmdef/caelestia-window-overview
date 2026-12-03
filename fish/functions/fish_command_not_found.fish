@@ -55,6 +55,11 @@ function fish_command_not_found
     end
 
     set -g ROAST_COUNT (math (set -q ROAST_COUNT; and echo $ROAST_COUNT; or echo 0) + 1)
+
+    # Remember the date of every typo, so the greeting can bring it up later
+    set -l state ~/.local/state/fish-roast
+    mkdir -p $state
+    date +%F >> $state/typos
     set -l cmd $argv[1]
     set -l n $ROAST_COUNT
     set -l hour (date +%-H)
